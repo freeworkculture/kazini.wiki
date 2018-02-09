@@ -32,7 +32,7 @@ This is the Aura of Humanity. This is the essence of FreeWork Culture; To do tha
 ## Kazini.Work Schematics
 
 ### The Kazini workflow 
-the Kazini.Work workflow can be defined within a user narrative we shall explore. Our principle (Agent Create) is a local government (LG) that wishes to convert waste into energy. Once the Energy is produced, our LG wishes for that Energy to be utilized within the region to spark Food, water and work creation, rather than merely sell the energy into the national grid. The LG wishes to thus create its own autonomous economy that ignites productivity and absorbs unemployed people within its region.
+The Kazini.Work workflow can be defined within a user narrative we shall explore. Our principle (Agent Create) is a local government (LG) that wishes to convert waste into energy. Once the Energy is produced, our LG wishes for that Energy to be utilized within the region to spark Food, water and work creation, rather than merely sell the energy into the national grid. The LG wishes to thus create its own autonomous economy that ignites productivity and absorbs unemployed people within its region.
 They have requested for several professional actors (Agent Curate) to curate the project and set parameters on timelines and project needs.
 
 Within Kazini.Work the workflow is as follows:
