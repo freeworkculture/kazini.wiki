@@ -11,7 +11,7 @@ FreeWork Culture can be defined as a collaboration between humanity, incorporati
 FreeWork Culture, the Kazini.Work platform and the economic model there in are a creation of 3 vision bearers, Chris Daniels Ohabo, Andrew Amadi and Betty Waitherero. (FreeWork Culture Whitepaper)
 
 ## The Aura Of Humanity - What is the essence FreeWork Culture?
-In a 2008 short story concept "The Aura of Roe" (unpublished), Communication Specialist Betty Waitherero visualizes a narrative where in a alternative history of Africa, a bereaved scientist uses alien technology to seek to bring his wife's soul back to life. 
+In a 2008 short story concept "The Aura of Roe" (unpublished), Communication Specialist Betty Waitherero visualizes a narrative where in an alternative history of Africa, a bereaved scientist uses alien technology to try and bring his wife's soul back to life. 
 The results are disastrous; his lack of fore-sight and selfish, narrow objective causes a cataclysmic explosion, rendering the entire vibrant society to ashes and leaving only a handful of survivors with no technology, forcing them to use stone age tools, and causing entire humanity to begin afresh from total chaos. 
 
 The history of world economies, and human evolution go hand in hand; for each economic crisis there was always a peak in population growth, a situation that the economic model of the time and place could not sustain resulting in several factors combining to lead to a economic collapse.
