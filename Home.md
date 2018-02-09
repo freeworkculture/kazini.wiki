@@ -8,20 +8,29 @@ FreeWork is a cryptocurrency enabled programmable economic model built on Ethere
 4.the Doers/Creators of Work ( People = Soldiers expanding the economy).
 
 FreeWork Culture can be defined as a collaboration between humanity, incorporating technology and enabled by currency that allows for humankind to do that which is imperative for its survival, to thrive, to accomplish and to express themselves. Within the FreeWork ecosystem all work is valorized, formalized, its workflow managed, and its results monetized. 
+
 FreeWork Culture, the Kazini.Work platform and the economic model there in are a creation of 3 vision bearers, Chris Daniels Ohabo, Andrew Amadi and Betty Waitherero. (FreeWork Culture Whitepaper)
 
 ## The Aura Of Humanity - What is the essence FreeWork Culture?
-In a 2008 short story concept "The Aura of Roe" (unpublished), Communication Specialist Betty Waitherero visualizes a narrative where in a alternative history of Africa, a bereaved scientist uses alien technology to seek to bring his wife's soul back to life. The results are disastrous; his lack of fore sight and selfish, narrow objective causes a cataclysmic explosion, rendering the entire vibrant society to ashes and leaving a handful of survivors with no technology, forcing them to live using stone age tools, and entire humanity to begin again from total chaos. 
+In a 2008 short story concept "The Aura of Roe" (unpublished), Communication Specialist Betty Waitherero visualizes a narrative where in a alternative history of Africa, a bereaved scientist uses alien technology to seek to bring his wife's soul back to life. 
+The results are disastrous; his lack of fore-sight and selfish, narrow objective causes a cataclysmic explosion, rendering the entire vibrant society to ashes and leaving only a handful of survivors with no technology, forcing them to use stone age tools, and causing entire humanity to begin afresh from total chaos. 
 
 The history of world economies, and human evolution go hand in hand; for each economic crisis there was always a peak in population growth, a situation that the economic model of the time and place could not sustain resulting in several factors combining to lead to a economic collapse.
-There have been 26 economic collapses in the 21st Century, 26 in just 17 years. With each successive crash, the production of Food, Water and Energy becomes completely impeded and it is only economies that rapidly adapt and switch to this basic productivity that survive successive crashes. Ultimately, lack of resources and gainful employment means that population migration becomes a survival tactic for millions. For others, wars over national resources and governments destroy what little remaining productivity is found within that economy. 
-Even as the world this year celebrates a population of 7.6 billion, it is more than apparent that the current economic systems can neither absorb nor produce sufficient food resources to prevent world hunger, and will be under producing even as the population rises.
+
+There have been 26 economic collapses in the 21st Century, 26 in just 17 years. With each successive crash, the production of Food, Water and Energy becomes completely impeded and it is only economies that rapidly adapt and switch to this basic productivity that survive successive crashes. 
+Ultimately, lack of resources and gainful employment means that population migration becomes a survival tactic for millions. For millions more, wars over national resources and governments destroy what little remaining productivity is found within that economy, creating a global refugee crisis never before seen.
+
+Even as the world this year marks a global population of 7.6 billion, it is more than apparent that the current economic systems can neither absorb nor produce sufficient food resources to prevent world hunger, and will be severely under producing even as the population rises.
+
 It is estimated that right now "some 795 million people in the world do not have enough food to lead a healthy active life. That's about one in nine people on earth. The vast majority of the world's hungry people live in developing countries, where 12.9 percent of the population is undernourished." World Hunger Statistics, Food Aid Organisaton.
 
-Just like our scientist in the "Aura of Roe" we cannot have a singular goal, that is self serving. We cannot have food, energy and water production centered in developed nations only and expect that everything will be okay. In fact a key factor in world migration is that there is not enough food being produced in the Global south, forcing millions northwards to where there is plenty. Ultimately, without an economic system that takes into consideration every human being on this planet, we shall have millions dying from hunger, millions dying in wars caused by fighting over resources and there after disease, global warming, climate change and poisoning of the earth can eliminate the rest.
+Just like our scientist in the "Aura of Roe" states cannot have a singular goal that is self serving. We cannot have food, energy and water production centered in developed nations only and expect that everything will be okay even as underdeveloped nations struggle.
+In fact a key factor in world migration is that there is not enough food being produced in developing nations, forcing millions to migrate to where there is plenty. 
+Ultimately, without an economic system that takes into consideration every human being on this planet, we shall have millions dying from hunger, millions dying in wars caused by fighting over resources and thereafter disease, global warming and poisoning of the earth resources threaten those who survive.
 
-Without change, we all will not survive, a matter that renown theoretical physicist Steven Hawking says that Humanity has about 100 years left to colonize another planet if we are to survive, given how things are dire on this planet. 
-He is not alone in stating this, we can hear the harbingers of a new stage in our evolution already; telling us about our collective humanity, about the sense of urgency, about the survival of the planet, about the need for each and every one of us to get to doing, and being and becoming that which we are meant to be, in order to fully express and thrive.
+Without change, Humanity will not survive, a matter that renown theoretical physicist Steven Hawking says that Humanity has about 100 years left to colonize another planet if we are to survive, given how things are dire on this planet. 
+He is not alone in stating this, we can hear the harbingers of a new stage in our evolution already; scientists, political activists, researchers, anthropologists, farmers and fishermen alike are all telling us about our collective humanity, about the sense of urgency, about the survival of the planet, about the need for each and every one of us to get to doing, and being and becoming that which we are meant to be, in order to fully express, survive and thrive.
+
 This is the Aura of Humanity. This is the essence of FreeWork Culture; To do that which is imperative for all humanity.
 
 ## Kazini.Work Schematics
@@ -33,7 +42,9 @@ They have requested for several professional actors (Agent Curate) to curate the
 Within Kazini.Work the workflow is as follows:
 
 Need identification (by Agent Create) creates concept pre-feasibility;
+
 Concept pre-feasibility (by agent Curate) creates feasibility Request for Proposals (RFP);
+
 RFP (by procuring agent) leads to Expresion of Interest (EOI) / Evaluation Contract.
 
 Once the EOI is uploaded into the system and accepted the contracting parties makes a promise to fulfill their contracts, and resources are released immediately. Able the artificial intelligence then manages the workflow and ensures that several contracts from Project Master Plan to service orders are issued, promised and fulfilled within the overall project schedule.
@@ -45,16 +56,22 @@ FreeWork culture is a culture of doing, of fulfilling promises and of being enab
 FreeWork Collaboration can be thus defined in the following schematic:
 
 Agent Root = Able (FreeWork Artificial Intelligence. Able is the agent that releases the ERC20 Decentralized Application (DoIt Currency), Able also runs the OSS, Able runs the Project Management Information System (PMIS), the WorkFlow DApp.
+
 Agent Create = Identifies Needs
+
 Agent Curate = Curates project, creates Request For Proposals
-Agent Service Delivery Organisation (SDO) = creates EOI; Project Contract, Makes promise to fulfill
+
+Agent Service Delivery Organisation (SDO) = creates EOI; Project Contract, Makes promise to fulfill contracts
+
 Agent Doer = Makes Promise to fullfill work activity.
 
 
 Within The Kazini platform thus activities require consistent collaboration between Able (AI), the Creators, the Curators, the SDO and the Doers such that all projects within the Kazini.Work platform are On time, On Budget and On Scope (OTUBOS).
+
 FreeWork Culture is an OTUBOS culture; that we are not only collaborating, millions of people doing different work in order to fulfil projects, but that all of us work in synchronicity in order to be OTUBOS, globally. 
 
 ### How to Mine DoIt Currency on Kazini.Work
+
 Freework is an economy, not an individual or company, so how does one acquire the crpytocurrency if there will be no Initial Coin Offer? How does one mine DoIt Coins?
 Within Kazini.Work platform DoIt Coins are stabilized (given value to STORE) by productivity.
 A person can Mine DoIt: 
