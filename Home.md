@@ -1,33 +1,30 @@
 # FREEWORK CULTURE
-FreeWork is a cryptocurrency enabled programmable economic model built on Ethereum Blockchain. Within FreeWork are certain elements that collectively create the FreeWork culture. These elements are:
+FreeWork is a programmable economic model built on Ethereum Blockchain. Within FreeWork are certain elements that collectively create the FreeWork culture. These elements are:
 
 1. Kazini.Work the platform (or governing economic model); 
 2. Able the Artificial Intelligence (WorkFlow Management Information System); 
-3. DoIt Currency (the Enablers) 
+3. DoIt Currency (the Enabler) 
 4. The Doers/Creators of Work ( People = Soldiers expanding the economy).
 
-FreeWork Culture can be defined as a collaboration between humanity, incorporating technology and enabled by currency that allows for humankind to do that which is imperative for its survival, to thrive, to accomplish and to express themselves. Within the FreeWork ecosystem all work is valorized, formalized, its workflow managed, and its results monetized. 
+FreeWork Culture can be defined as a collaboration that is between all humanity, that incorporates technology and that is valorized which allows for humankind to do that which is imperative for its survival, to thrive, to accomplish and to express themselves. Within the FreeWork ecosystem all work is valorized, formalized, its workflow managed, and its results monetized. 
 
 FreeWork Culture, the Kazini.Work platform and the economic model there in are a creation of 3 vision bearers, Chris Daniels Ohabo, Andrew Amadi and Betty Waitherero. (FreeWork Culture Whitepaper)
 
+We believe work is a human right, because it is through universal ability and willingness to do and access worthwhile work, that other social and economic rights such as universal healthcare, clean water, housing, sufficient food, energy and education are realized for each person. FreeWork culture means that it is possible to have is universal basic work for all. 
+
 ## The Aura Of Humanity - What is the essence FreeWork Culture?
-In a 2008 short story concept "The Aura of Roe" (unpublished), Communication Specialist Betty Waitherero visualizes a narrative where in an alternative history of Africa, a bereaved scientist uses alien technology to try and bring his wife's soul back to life. 
-The results are disastrous; his lack of fore-sight and selfish, narrow objective causes a cataclysmic explosion, rendering the entire vibrant society to ashes and leaving only a handful of survivors with no technology, forcing them to use stone age tools, and causing entire humanity to begin afresh from total chaos. 
+In a 2008 short story concept "The Aura of Roe" (unpublished), Communication Specialist Betty Waitherero visualizes a narrative where in an alternative history of Africa, a widower scientist uses alien technology to try and bring his wife's soul back to life. The results are disastrous; his lack of fore-sight and selfish, narrow objective causes a cataclysmic explosion, rendering the entire vibrant African society to ashes and leaving only a handful of survivors with no technology, forcing them to use stone age tools, and causing entire humanity to begin afresh from total chaos. 
 
-The history of world economies, and human evolution go hand in hand; for each economic crisis there was always a peak in population growth, a situation that the economic model of the time and place could not sustain resulting in several factors combining to lead to a economic collapse.
+The history of world economies, and human evolution go hand in hand; for each economic crisis there was always a peak in population growth coupled by a plateau in productivity, meaning that while autonomous consumption within the economy remained steady, the production of food, water, energy dwindled or became grossly insufficient; a situation that the economic model of the time and place could not sustain resulting in several factors combining to lead to a economic collapse.
 
-There have been 26 economic collapses in the 21st Century, 26 in just 17 years. With each successive crash, the production of Food, Water and Energy becomes completely impeded and it is only economies that rapidly adapt and switch to this basic productivity that survive successive crashes. 
-Ultimately, lack of resources and gainful employment means that population migration becomes a survival tactic for millions. For millions more, wars over national resources and governments destroy what little remaining productivity is found within that economy, creating a global refugee crisis never before seen.
+There have been 26 economic collapses in the 21st Century, 26 in just 17 years. With each successive crash, the production of Food, Water and Energy becomes completely impeded and it is only economies that rapidly adapt and switch to this basic productivity that survive successive crashes. Ultimately, lack of resources and gainful employment means that population migration becomes a survival tactic for millions. For millions more, wars over national resources and governments destroy what little remaining productivity is found within that economy, creating a global refugee crisis never before seen.
 
-Even as the world this year marks a global population of 7.6 billion, it is more than apparent that the current economic systems can neither absorb nor produce sufficient food resources to prevent world hunger, and will be severely under producing even as the population rises.
+Even as the world this year marks a global population of 7.6 billion, it is more than apparent that the current economic systems can neither absorb nor produce sufficient food resources to prevent world hunger, and will be severely under producing even as the population rises. A shortfall in millions of calorific tons means that many nations currently already import food, which in turn inflates the price of food.
 
-It is estimated that right now "some 795 million people in the world do not have enough food to lead a healthy active life. That's about one in nine people on earth. The vast majority of the world's hungry people live in developing countries, where 12.9 percent of the population is undernourished." World Hunger Statistics, Food Aid Organisaton.
+Just like our scientist in the "Aura of Roe," a country cannot have a singular goal that is entirely self serving. We cannot have food, energy and water production centered in developed nations only and expect that everything will be okay even as underdeveloped nations struggle. In fact a key factor in world migration is that there is not enough food, energy or water being produced in developing nations, forcing millions to migrate to where there is plenty. 
+Without an economic system that takes into consideration every human being on this planet, we shall have millions dying from hunger, millions dying in wars caused by fighting over resources and thereafter disease, global warming and poisoning of the earth resources threaten those who survive.
 
-Just like our scientist in the "Aura of Roe" states cannot have a singular goal that is self serving. We cannot have food, energy and water production centered in developed nations only and expect that everything will be okay even as underdeveloped nations struggle.
-In fact a key factor in world migration is that there is not enough food being produced in developing nations, forcing millions to migrate to where there is plenty. 
-Ultimately, without an economic system that takes into consideration every human being on this planet, we shall have millions dying from hunger, millions dying in wars caused by fighting over resources and thereafter disease, global warming and poisoning of the earth resources threaten those who survive.
-
-Without change, Humanity will not survive, a matter that renown theoretical physicist Steven Hawking says that Humanity has about 100 years left to colonize another planet if we are to survive, given how things are dire on this planet. 
+Without a change in economic paradigm, Humanity will not survive, a matter that renown theoretical physicist Steven Hawking says that Humanity has about 100 years left to colonize another planet if we are to survive, given how things are dire on this planet. 
 He is not alone in stating this, we can hear the harbingers of a new stage in our evolution already; scientists, political activists, researchers, anthropologists, farmers and fishermen alike are all telling us about our collective humanity, about the sense of urgency, about the survival of the planet, about the need for each and every one of us to get to doing, and being and becoming that which we are meant to be, in order to fully express, survive and thrive.
 
 This is the Aura of Humanity. This is the essence of FreeWork Culture; To do that which is imperative for all humanity.
