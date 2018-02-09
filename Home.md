@@ -61,7 +61,7 @@ Agent Service Delivery Organisation (SDO) = creates EOI; Project Contract, Makes
 Agent Doer = Makes Promise to fullfill work activity.
 
 
-Within The Kazini platform thus activities require consistent collaboration between Able (AI), the Creators, the Curators, the SDO and the Doers such that all projects within the Kazini.Work platform are On time, On Budget and On Scope (OTUBOS).
+Within The Kazini platform thus activities require consistent collaboration between Able (AI), the Creators, the Curators, the SDO and the Doers such that all projects within the Kazini.Work platform are On Time, Under Budget and On Scope (OTUBOS).
 
 FreeWork Culture is an OTUBOS culture; that we are not only collaborating, millions of people doing different work in order to fulfil projects, but that all of us work in synchronicity in order to be OTUBOS, globally. 
 
