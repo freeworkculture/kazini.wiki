@@ -4,8 +4,7 @@ FreeWork is a cryptocurrency enabled programmable economic model built on Ethere
 1. Kazini.Work the platform (or governing economic model); 
 2. Able the Artificial Intelligence (WorkFlow Management Information System); 
 3. DoIt Currency (the Enablers) 
-
-4.the Doers/Creators of Work ( People = Soldiers expanding the economy).
+4. The Doers/Creators of Work ( People = Soldiers expanding the economy).
 
 FreeWork Culture can be defined as a collaboration between humanity, incorporating technology and enabled by currency that allows for humankind to do that which is imperative for its survival, to thrive, to accomplish and to express themselves. Within the FreeWork ecosystem all work is valorized, formalized, its workflow managed, and its results monetized. 
 
