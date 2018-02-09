@@ -4,6 +4,7 @@ FreeWork is a cryptocurrency enabled programmable economic model built on Ethere
 1. Kazini.Work the platform (or governing economic model); 
 2. Able the Artificial Intelligence (WorkFlow Management Information System); 
 3. DoIt Currency (the Enablers) 
+
 4.the Doers/Creators of Work ( People = Soldiers expanding the economy).
 
 FreeWork Culture can be defined as a collaboration between humanity, incorporating technology and enabled by currency that allows for humankind to do that which is imperative for its survival, to thrive, to accomplish and to express themselves. Within the FreeWork ecosystem all work is valorized, formalized, its workflow managed, and its results monetized. 
@@ -57,10 +58,15 @@ FreeWork Culture is an OTUBOS culture; that we are not only collaborating, milli
 Freework is an economy, not an individual or company, so how does one acquire the crpytocurrency if there will be no Initial Coin Offer? How does one mine DoIt Coins?
 Within Kazini.Work platform DoIt Coins are stabilized (given value to STORE) by productivity.
 A person can Mine DoIt: 
+
 As Doer - by fulfilling a promise to complete work
+
 As a currency exchange trader - by depositing a different currency and exchanging it for DoIt Currency on Kazini.Work
+
 As Rate/Discounting Investor  - by Depositing a different currency and receiving a deposit certficate
+
 As Margin Trader/Investor - depositing a different currency and receiving a deposit certificate.
+
 Conversely an Investor relinquishes a deposit certificate and receives DoIt currency. 
 
 
