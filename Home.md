@@ -1,5 +1,5 @@
 # FREEWORK CULTURE
-FreeWork is a programmable economic model built on Ethereum Blockchain. Within FreeWork are certain elements that collectively create the FreeWork culture. These elements are:
+FreeWork is a programmable economy model built on Ethereum Blockchain. Within FreeWork are certain elements that collectively create the FreeWork culture. These elements are:
 
 1. Kazini.Work the platform (or governing economic model); 
 2. Able the Artificial Intelligence (WorkFlow Management Information System); 
@@ -10,7 +10,7 @@ FreeWork Culture can be defined as a collaboration that is between all humanity,
 
 FreeWork Culture, the Kazini.Work platform and the economic model there in are a creation of 3 vision bearers, Chris Daniels Ohabo, Andrew Amadi and Betty Waitherero. (FreeWork Culture Whitepaper)
 
-We believe work is a human right, because it is through universal ability and willingness to do and access worthwhile work, that other social and economic rights such as universal healthcare, clean water, housing, sufficient food, energy and education are realized for each person. FreeWork culture means that it is possible to have universal basic work for all. 
+We believe work is a human right, because it is through universal ability and willingness to do and access worthwhile work, that other social and economic rights such as universal healthcare, clean water, housing, sufficient food, energy and education are realized for each person. Work is essential to our psychological well being and gives validation to our every belief, desire and intention. FreeWork culture means that it is possible to have universal basic work for all. 
 
 ## The Aura Of Humanity - What is the essence FreeWork Culture?
 In a 2008 short story concept "The Aura of Roe" (unpublished), Communication Specialist Betty Waitherero visualizes a narrative where in an alternative history of Africa, a widower scientist uses alien technology to try and bring his wife's soul back to life. The results are disastrous; his lack of fore-sight and selfish, narrow objective causes a cataclysmic explosion, rendering the entire vibrant African society to ashes and leaving only a handful of survivors with no technology, forcing them to use stone age tools, and causing entire humanity to begin afresh from total chaos. 
