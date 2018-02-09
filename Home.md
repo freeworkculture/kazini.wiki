@@ -1,9 +1,10 @@
 # FREEWORK CULTURE
-FreeWork is a cryptocurrency enabled programmable economic model built on Ethereum Blockchain. Within FreeWork are certain elements that collectively create the FreeWork culture - 
-Kazini.Work the platform (or governing economic model); 
-Able the Artificial Intelligence (WorkFlow Management Information System); 
-DoIt Currency (the Enablers) 
-and the Doers/Creators of Work ( People = Soldiers expanding the economy).
+FreeWork is a cryptocurrency enabled programmable economic model built on Ethereum Blockchain. Within FreeWork are certain elements that collectively create the FreeWork culture. These elements are:
+
+1. Kazini.Work the platform (or governing economic model); 
+2. Able the Artificial Intelligence (WorkFlow Management Information System); 
+3. DoIt Currency (the Enablers) 
+4.the Doers/Creators of Work ( People = Soldiers expanding the economy).
 
 FreeWork Culture can be defined as a collaboration between humanity, incorporating technology and enabled by currency that allows for humankind to do that which is imperative for its survival, to thrive, to accomplish and to express themselves. Within the FreeWork ecosystem all work is valorized, formalized, its workflow managed, and its results monetized. 
 FreeWork Culture, the Kazini.Work platform and the economic model there in are a creation of 3 vision bearers, Chris Daniels Ohabo, Andrew Amadi and Betty Waitherero. (FreeWork Culture Whitepaper)
