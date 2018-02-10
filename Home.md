@@ -1,5 +1,5 @@
 # FREEWORK CULTURE
-FreeWork is a programmable economy model built on Ethereum Blockchain. Within FreeWork are certain elements that collectively create the FreeWork culture. These elements are:
+FreeWork is a programmable economy model built on Ethereum Blockchain. The elements that collectively create the FreeWork culture are:
 
 1. Kazini.Work the platform (or governing economic model); 
 2. Able the Artificial Intelligence (WorkFlow Management Information System); 
