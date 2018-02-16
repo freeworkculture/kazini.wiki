@@ -1,4 +1,4 @@
-# FREEWORK CULTURE
+# FREEWORK IS A CULTURE
 FreeWork is a rules based economics framework that aims to create work, manage workflow and monetise its results. It is designed and built as a programmable protocol layer enabled by the underlying Ethereum Blockchain technology. The elements that collectively create the FreeWork culture are:
 
 1. Kazini.Work the platform (or governing economic model); 
@@ -6,9 +6,9 @@ FreeWork is a rules based economics framework that aims to create work, manage w
 3. DoIt Currency (the Enabler) 
 4. The Doers/Creators of Work ( People who expand the economy by Doing the work, and by creating work).
 
-FreeWork Culture can be defined as a collaboration that is between all humanity, that incorporates technology and that is valorized which allows for humankind to do that which is imperative for its survival, to thrive, to accomplish and to express themselves. Within the FreeWork ecosystem all work is valorized, formalized, its workflow managed, and its results monetized. 
+FreeWork Culture is a collaboration that is between all humanity, that incorporates technology and that is valorized which allows for humankind to do that which is imperative for its survival, to thrive, to accomplish and to express themselves. Within the FreeWork ecosystem all work is valorized, formalized, its workflow managed, and its results monetized. 
 
-FreeWork Culture, the Kazini.Work platform and the economic model there in are a creation of 3 vision bearers, Chris Daniels Ohabo, Andrew Amadi and Betty Waitherero. (FreeWork Culture Whitepaper)
+FreeWork Culture, the Kazini.Work platform and the economic model there in are a creation of 3 vision bearers, Chris Daniels Ohabo, Andrew Amadi and Betty Waitherero. 
 
 Work is a human right, because it is through universal ability and willingness to do and access worthwhile work, that other social and economic rights such as universal healthcare, clean water, housing, sufficient food, energy and education are realized for each person. Work is essential to people's psychological well being and gives validation to every belief, desire and intention. FreeWork culture means that it is possible to have universal basic work for all. FreeWork Culture means that Beliefs, Desires and Intentions (BDI) are constantly aligned, such that individuals engage in work that meet their BDI and while at the same time, people are able to grow, change and adapt their BDI towards their overall imperative, to do and to become. FreeWork means to work **_freely_**, without impediment, in a trust-less, permission-less system.
 
