@@ -7,19 +7,29 @@ cash transfer, blockchain, smart contract, ethereum, mobile payment, stablecoin,
 
 ## INTRODUCTION AND CONTEXT
 The traditional framework for the injection and flow of resources in countries is primarily through use of country systems and private sector participation. For the later, this is a trivial feat in competitive market economies where goods and labour move freely. As to the former, the use of country system is fundamentally bounded to the principal-agent dilemma. It is not assured that governments will be honest, efficient and diligent resource administrators and this has important influence in the overall performance of factor productivity. A capital goods supplier is not assured that its resource allocation will be efficiently applied and of return on investment and or any recourse thereof. A labour supplier is not assured that their resource allocation will have equal opportunity, fair compensation and long-term prospects.
+
 The persistence of this threat even when it can be reasonably accounted for within the cost of doing business and mitigated, poses a hypothetical conclusion that – Factor productivity, lacks sufficient incentive that motivates them to ignore the risk, peril and hazard posed by the principal-agent dilemma. 
+
 As pressure mounts on political, economic and scientific leaders to deliver inclusive growth and shared prosperity, this whitepaper’s contribution is to layout an approach to use of socioeconomic sovereignty to correct structural imbalances and rehabilitate nation economies. 
+
 In the paper: 
 We establish sufficient conditions that resolve the principal-agent dilemma.
 We evaluate decentralised incentive systems as a proven resource mobilisation and allocation strategy.
+
 We outline a simple intervention model for autonomous monetary and socioeconomic agents to grow rate of real factor inputs – labour and capital, which induces capacity-generating productivity, consumption and wealth in closed or open economies. 
 We find that under certain simplifying assumptions and plausible conditions, socioeconomic agents interacting autonomously are able to establish mechanisms to unlock income earning and wealth accumulation that may indeed dominate country systems in delivering quality growth and shared prosperity in the places that need it most.
+
 If one can adopt these two paradigms, and in a world desperately looking for a killer app, what follows? Now that we know that it is possible to collaborate freely, to move human-skills and capital openly and expediently participate without barriers and “what if?” fears from another era/error, what do we do? 
+
 In the paper we explore use of socioeconomic sovereignty to correct structural imbalances and rehabilitate nation economies.
+
 Section 4: We present the system-engagement processes of the FreeWork system its applications and discuss future directions of the system
+
 The section proceeds as follows: after the introduction, 
 Section 2 sets up a simple general equilibrium model and proves general conditions under which aggregate demand and supply can be derived separately for both static and dynamic models. 
+
 Section 3 provides a simple demonstration of how altering preferences to make the conditions hold can alter the result of the model. 
+
 Section 4 discusses how restrictive the conditions are, Section 5 extends the results to some interesting special cases, and Section 6 concludes.
 
 
