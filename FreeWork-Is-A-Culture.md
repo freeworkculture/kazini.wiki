@@ -1,3 +1,4 @@
+# Technology and Humanity in collaboration
 FreeWork is a rules based economics framework that aims to create work, manage workflow and monetise its results. It is designed and built as a programmable protocol layer enabled by the underlying Ethereum Blockchain technology. The elements that collectively create the FreeWork culture are:
 
 1. Kazini.Work the platform (or governing economic model); 
