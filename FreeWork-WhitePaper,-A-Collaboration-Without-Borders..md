@@ -42,7 +42,7 @@ cash transfer, blockchain, smart contract, ethereum, mobile payment, stablecoin,
 
 
 
-_**On September 25th 2015, countries adopted a set of goals to end poverty, protect the planet, and ensure prosperity for all as part of a new sustainable development agenda. **_
+_**On September 25th 2015, countries adopted a set of goals to end poverty, protect the planet, and ensure prosperity for all as part of a new sustainable development agenda.**_
 _**Each goal has specific targets to be achieved over the next 15 years. For the goals to be reached, everyone needs to do their part: governments, the private sector, civil society and**_
 _**people like you.**_
 
