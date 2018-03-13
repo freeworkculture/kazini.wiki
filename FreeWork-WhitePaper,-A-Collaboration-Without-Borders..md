@@ -21,7 +21,7 @@ Keywords: value stream, production, food, energy, water, labour, HR, remittance,
 cash transfer, blockchain, smart contract, ethereum, mobile payment, stablecoin, cryptocash
 
 
-# Table of Contents
+# Table of Contents
 
 ## FREEWORK	ii
 
@@ -35,19 +35,16 @@ cash transfer, blockchain, smart contract, ethereum, mobile payment, stablecoin,
 4.	MAKE COLLABORATION	5
 5.	EXCHANGE COLLABORATION	9
 6.	COLLABORATION IN A NETWORK	24
-## APPENDIX	III
+## APPENDIX	III
 
 
 
 
 
 
-
-
-
-**_On September 25th 2015, countries adopted a set of goals to end poverty, protect the planet, and ensure prosperity for all as part of a new sustainable development agenda. _**
-**_Each goal has specific targets to be achieved over the next 15 years. For the goals to be reached, everyone needs to do their part: governments, the private sector, civil society and_**
-**_people like you._**
+_**On September 25th 2015, countries adopted a set of goals to end poverty, protect the planet, and ensure prosperity for all as part of a new sustainable development agenda. **_
+_**Each goal has specific targets to be achieved over the next 15 years. For the goals to be reached, everyone needs to do their part: governments, the private sector, civil society and**_
+_**people like you.**_
 
 
 ## INTRODUCTION AND CONTEXT
@@ -59,17 +56,20 @@ As pressure mounts on political, economic and scientific leaders to deliver incl
 In the paper: 
 
 We establish sufficient conditions that resolve the principal-agent dilemma.
+
 We evaluate decentralised incentive systems as a proven resource mobilisation and allocation strategy.
+
 We outline a simple intervention model for autonomous monetary and socioeconomic agents to grow rate of real factor inputs – labour and capital, which induces capacity-generating productivity, consumption and wealth in closed or open economies. 
+
 We find that under certain simplifying assumptions and plausible conditions, socioeconomic agents interacting autonomously are able to establish mechanisms to unlock income earning and wealth accumulation that may indeed dominate country systems in delivering quality growth and shared prosperity in the places that need it most.
 
 If one can adopt these two paradigms, and in a world desperately looking for a killer app, what follows? Now that we know that it is possible to collaborate freely, to move human-skills and capital openly and expediently participate without barriers and “what if?” fears from another era/error, what do we do? 
 
 In the paper we explore use of socioeconomic sovereignty to correct structural imbalances and rehabilitate nation economies.
 
-Section 4: We present the system-engagement processes of the FreeWork system its applications and discuss future directions of the system
+Section 4: We present the system-engagement processes of the FreeWork system its applications and discuss future directions of the system.
 
-The section proceeds as follows: after the introduction, 
+The sections proceeds as follows: after the introduction, 
 
 Section 2 sets up a simple general equilibrium model and proves general conditions under which aggregate demand and supply can be derived separately for both static and dynamic models. 
 
@@ -82,44 +82,58 @@ Section 4 discusses how restrictive the conditions are, Section 5 extends the re
 **_In this section, we objectively derive the form, feature and implementation of crypto currency and demonstrate sufficient and necessary conditions compatible with Mises’s regression theorem._**
 
 ## A MECHANISM  FOR COLLABORATION
-“The theory of the value of money as such can trace back the objective exchange value of money only to that point where it ceases to be the value of money and becomes merely the value of a commodity. If in this way we continually go farther and farther back we must eventually arrive at a point where we no longer find any component in the objective exchange value of money that arises from valuations based on the function of money as a common medium of exchange; where the value of money is nothing other than the value of an object that is useful in some other way than as money. Before it was usual to acquire goods in the market, not for personal consumption, but simply in order to exchange them again for the goods that were really wanted, each individual commodity was only accredited with that value given by the subjective valuations based on its direct utility.”          									Mises’s Regression Theorem
+_“The theory of the value of money as such can trace back the objective exchange value of money only to that point where it ceases to be the value of money and becomes merely the value of a commodity. If in this way we continually go farther and farther back we must eventually arrive at a point where we no longer find any component in the objective exchange value of money that arises from valuations based on the function of money as a common medium of exchange; where the value of money is nothing other than the value of an object that is useful in some other way than as money. Before it was usual to acquire goods in the market, not for personal consumption, but simply in order to exchange them again for the goods that were really wanted, each individual commodity was only accredited with that value given by the subjective valuations based on its direct utility.”          									Mises’s Regression Theorem_
+
 Money, when it comes down to it, is a mechanism for collaboration. Money moves human energy, skills, and time between us, in different “containers”, and stores its value. When you control the money, you control everything– markets, prices, risk, investment, savings, rates, hiring, wages, sovereign debt, housing starts, etc. 
 The commodity value of fiat money is the underlying normative belief in the government (agent) to always act in the best interest of the commonwealth (principal). This is so because (1) all fiat currency is established by governments, and (2) the strength of this belief is directly proportional to the fiat power of the country, as observed in ICP-2011 between countries and their contemporaries. In as far as, factor productivity (principals) withhold their collaboration (money) because they are not convinced that a counterparty (agent) will not succeed in acting undetected contrary to their interest; the challenges to mobilising resources for global socio-economic growth and development can be perceived in terms of the principal-agent problem. 
 The commodity value of digital cryptocurrency is the governance implemented in the source code of the digital cryptocurrency. This protocol reliably asserts that a player in a game cannot make a credible threat to disregard a later action that will not be in their interest when the time comes to take the action. Absent that threat, a player in a game has much to gain from the ability to commit in advance. In the digital cryptocurrency ecosystem, users (principals) exchange their collaboration (money) because they are not convinced that a counterparty (agent) will succeed in taking a later action undetected contrary to their interest.
+
 
-In this section, we objectively derive the form, feature and implementation of crypto currency and demonstrate sufficient and necessary conditions compatible with Mises’s regression theorem.
-LETS MAKE COLLABORATION
+_**In this section, we objectively derive the form, feature and implementation of crypto currency and demonstrate sufficient and necessary conditions compatible with Mises’s regression theorem.**_
+
+## LETS MAKE COLLABORATION
 The discussion around digital cryptocurrency and the regression theorem usually focuses on whether cryptocurrency has some intrinsic worth (non-monetary use). If digital cryptocurrency is intrinsically worthless, the regression theorem is invalid, meaning an object may become money despite lacking a non-monetary use at the outset. If cryptocurrency has some non-monetary use at the outset, the regression theorem remains intact.
-In terms of the principal-agent problem.
+
+### (a) In terms of the principal-agent problem.
 Almost every aspect of socio-economic life is a collective action problem, so much so that the normative scope of social science might be described through the principal-agent relationship. The principal is one who, within predefined terms, assigns a task to an agent, who performs the task on the principal’s behalf. If the agent’s incentives are not aligned with those of the principal and the principal cannot monitor the agent’s actions, the agent has both the motivation and the ability to act undetected against the principal’s interests. This scenario is referred to as the “principal–agent problem.”  It is important to assert that the entire digital currency ecosystem is a decentralised incentives marketplace. Participants have a free predictable choice of incentives (block rewards and transaction fees) or penalties (mining equipment and electricity). Network interactions are associated with economic approval. Anticipation of economic sanctions has important network consequences under the proof-of-work/stake matrix. It is observable that: (1) The ecosystem is yet to experience a “hard-fork” or substantial slowdown that is attributed to rational attacks, (2) The protocols keeps performing according to specification, even though mining pools would be able to launch collaborative attacks given the power they control. (3) The natural incentives (expected revenue of miners) and high monetary value can explain why miners keep mining given the plausibility of attacks.
 The above being true, then the assertion that “the digital currency ecosystem’s implementation of blockchain technology reliably solves the principal-agent problem” holds.
-In terms of The Value of Research
+
+### (b) In terms of The Value of Research
 The typical way we have to evaluate the impact of research in economics and any other sciences is to count citations, and possibly weigh them in some way, (except maybe where patents are relevant). However, this only evaluates how the research output is viewed within a narrowly defined scientific community. Nederhof and Meijer (1995) argue that research does not improve living conditions directly, but that research results need to be transferred to users outside the science system to generate useful applications.
-Hofmeister (2011) espoused VA-index method allows research assess performance in terms of utility by combining the value of applications with the corresponding shares of research influence. The VA-index distributes the value of all applications that embody  the works of research which the applications directly rely on, and further to the works of research of previous generations which the authors of the immediate reference sources have directly or indirectly made use of. Based on the flow of scientific results, a value-added (VA) index is developed that can, in principle, be used to assign a monetary value to any research result and, by aggregation, on entire academic disciplines or sub-disciplines.  Interestingly,it  properly attribute the intellectual source of a new product or process within this model, but the exercise is of little value if it is not possible to quantify the social value of the end-application.
+Hofmeister (2011) espoused VA-index method allows research assess performance in terms of utility by combining the value of applications with the corresponding shares of research influence. The VA-index distributes the value of all applications that embody the works of research which the applications directly rely on, and further to the works of research of previous generations which the authors of the immediate reference sources have directly or indirectly made use of. Based on the flow of scientific results, a value-added (VA) index is developed that can, in principle, be used to assign a monetary value to any research result and, by aggregation, on entire academic disciplines or sub-disciplines.  Interestingly,it properly attribute the intellectual source of a new product or process within this model, but the exercise is of little value if it is not possible to quantify the social value of the end-application.
 Contemporarily, distributed computing is a  conceptual framework that continues to be researched in broad scientific spheres. Spin-off implementations such as blockchain technologies and digital currency and their contribution to social welfare offer an interesting perspective from where to evaluate and quantify the social value of the end-application. As of writing, 1300 Cryptocurrencies traded in 6735 Markets have a total Market Capitalisation of $232,443,124,567 volume traded in the last 24hrs is $7,666,590,179 the single largest counter is BTC with a Dominance of 55.4%. The experiential evidence makes it therefore possible to evaluate the end-application from a social-value proposition and draw sufficient conclusion.
-Transfer of knowledge to users outside the science system can therefore be regarded as final product of any scientific endeavour.The above being true, then the assertion that “market capitalisation of cryptocurrency reliably validates as important and viable, generations of scientific-research works to create techniques and systems that produce allocations that are normatively acceptable” holds. 
+Transfer of knowledge to users outside the science system can therefore be regarded as final product of any scientific endeavour. The above being true, then the assertion that “market capitalisation of cryptocurrency reliably validates as important and viable, generations of scientific-research works to create techniques and systems that produce allocations that are normatively acceptable” holds. 
 
-This section outlines a method whereby consistent with the foregoing conclusion sufficient and necessary conditions are established that support unconstrained allocations of factor productivity.
-EXPECTATIONS AND COLLECTIVE ACTION
+_This section outlines a method whereby consistent with the foregoing conclusion sufficient and necessary conditions are established that support unconstrained allocations of factor productivity._
+
+## EXPECTATIONS AND COLLECTIVE ACTION
 It is a basic human right of every person, acting on their own volition and without discrimination or exploitation, to work and undertake trade, industry and innovation. 
 Two years ago the 17 Sustainable Development Goals (SDGs) of the 2030 Agenda officially came into force. With these new Goals, the universal call to action is for all countries to collaborate in correcting the structural imbalances in their countries that have given rise to intractable poverty, inequality and climate change, while ensuring that no one is left behind. The adopted blueprint sets out 17 areas in which a lump sum allocation of factors of production – labour and capital, is required to achieve the goals. 
 While the SDGs are not legally binding, governments are expected to take ownership and establish national frameworks for their achievement. This bears two propositions therefore:
 It is imperative to solve the principal-agent problem in order to efficiently mobilise and allocate factors of production so as to achieve the 17 sustainable goals for development.
 The challenges to mobilising global collaboration for socio-economic growth and development can be perceived in terms of the digital cryptocurrency solution.
 
-MAKE COLLABORATION
-Human Capital Accounting
-“Physical capital is created by making changes in materials so as to form tools that facilitate production, human capital is created by changing persons so as to give them skills and capabilities that make them able to act in new ways”  (Coleman, 1990, 304).
-Human capital accounting models attempt to resolve the principle question of, whether to measure proactively the potential value, or retroactively the realised value of human resource. In operation or not, there is a consideration that autonomous consumption aggregates’ provides that human capital will always incur a marginal cost to the system.. This provides a significant basis to choose to account proactively and further develop an indexing system that motivates unlimited realisation of that potential.
- Theoretic Synthesis
+## MAKE COLLABORATION
+### Human Capital Accounting
+_“Physical capital is created by making changes in materials so as to form tools that facilitate production, human capital is created by changing persons so as to give them skills and capabilities that make them able to act in new ways”  (Coleman, 1990, 304)._
+
+Human capital accounting models attempt to resolve the principle question of, whether to measure proactively the potential value, or retroactively the realised value of human resource. In operation or not, there is a consideration that autonomous consumption aggregates’ provides that human capital will always incur a marginal cost to the system. This provides a significant basis to choose to account proactively and further develop an indexing system that motivates unlimited realisation of that potential.
+##  Theoretic Synthesis
 Consider a competency framework index made up of the following four components’ contribution to labour factor input:
-Talent: All human resources are bestowed upon them certain abilities, characteristics, and wherewithal that enables them to be positioned distinctly from one another. Factors that directly affect estimations are (a) the minimum threshold, (b) the number of simultaneous abilities, (c) a conjunctive or disjunctive definition of abilities, and (d) the correlations between the various abilities assessed. A tensor flow object allows the simultaneous manipulation of various values of the four parameters to observe how they affect the theoretical prevalence of gifted and talented individuals.
-Experience: All human resources encounter natural, influenced or deliberate phenomena that leave strong impressions in the individuals and that correlates distinctly with developmental changes.. This are the individuals’ experiences represented in eight seven-year cycles in a lifetime and the minimum accounting age is 14 years. 
-Qualifications: All human resources attain levels of development that is measureable and can be validated through a formal merit system from {primary, secondary, a-tertiary, certificate, diploma, under-graduate, post-graduate, doctorate}.
-Reputation: All human resources attain recognition for idiosyncrasies that are important to the market. The ability to establish the degree of the binding between nodes on the network will cause the emergence of a decentralized fault-tolerant web of confidence for all nodes. This web of trust will self-administer introductions, vetting and endorsements of users based on trade, social and networking encounters.
-Formal Description
+
+**Talent:** All human resources are bestowed upon them certain abilities, characteristics, and wherewithal that enables them to be positioned distinctly from one another. Factors that directly affect estimations are (a) the minimum threshold, (b) the number of simultaneous abilities, (c) a conjunctive or disjunctive definition of abilities, and (d) the correlations between the various abilities assessed. A tensor flow object allows the simultaneous manipulation of various values of the four parameters to observe how they affect the theoretical prevalence of gifted and talented individuals.
+
+**Experience:** All human resources encounter natural, influenced or deliberate phenomena that leave strong impressions in the individuals and that correlates distinctly with developmental changes. These are the individuals’ experiences represented in eight seven-year cycles in a lifetime and the minimum accounting age is 14 years. 
+
+**Qualifications:** All human resources attain levels of development that is measurable and can be validated through a formal merit system from {primary, secondary, a-tertiary, certificate, diploma, under-graduate, post-graduate, doctorate}.
+
+**Reputation:** All human resources attain recognition for idiosyncrasies that are important to the market. The ability to establish the degree of the binding between nodes on the network will cause the emergence of a decentralized fault-tolerant web of confidence for all nodes. This web of trust will self-administer introductions, vetting and endorsements of users based on trade, social and networking encounters.
+
+### Formal Description
 Let T be the talent identifier, estimated using the general function of the multinormal distribution (Johnson & Kotz, 1972) below
-fk(X)=(2π)-k2|det(C)|-12exp [-12(X-mu)T C{-1} (X-mu) ] 
+
+**fk(X)=(2π)-k2|det(C)|-12exp [-12(X-mu)T C{-1} (X-mu) ] **
+
 Where:
  “k” is the number of simultaneous abilities considered.
 X is the minimum threshold selected in z scores for the set of k abilities. In this case the matrix allows a different selection ratio for each variable k.
@@ -135,9 +149,9 @@ Let R be reputation identifier, an estimated quantity given by the sum of transi
 Defined in this way, we can therefore express the human-capital-adjusted labour factor input as in a trivial summation:
 H=T+R+q(0.1E)
 It is also further possible to derive this solution using a tensor object.
-Implementing the Work Model
-KAZINI.WORK
-KAZINI.WORK is a multi-agent process, control and integration framework built as an ethereum decentralised application. Most significantly, it enables a methodical, functional and procedural approach to undertake projects that are difficult or impossible for an individual agent or a monolithic system to solve. The model  provides a human-machine interface to a smart contract logic that allows anybody to create projects, interpret these projects into work, and schedule the work into tasks. Furthermore, the model allocates the tasks to agents, incentivise agent behaviours and actions to complete the tasks,generate and distribute an ERC20 token to all agents involved in the specific project.
+### Implementing the Work Model
+### KAZINI.WORK
+KAZINI.WORK is a multi-agent process, control and integration framework built as an ethereum decentralised application. Most significantly, it enables a methodical, functional and procedural approach to undertake projects that are difficult or impossible for an individual agent or a monolithic system to solve. The model  provides a human-machine interface to a smart contract logic that allows anybody to create projects, interpret these projects into work, and schedule the work into tasks. Furthermore, the model allocates the tasks to agents, incentivises agent behaviours and actions to complete the tasks, generate and distribute an ERC20 token to all agents involved in the specific project.
 Its intended use is in:
 Deciding what to do and initiating how it will be done; this is the planning function. This involves any agent(s) setting a purpose or goal and establishing the objectives for achieving it consistent with higher-level individual goals, resources, and constraints in the environment.
 Arranging for the work to be done; this is the organizing function. This involves mobilising any agents) to (1) recruit, train, and assemble in teams with specified authority, responsibility, and accountability relationships; (2) acquire and allocate facilities, materials, capital, and other resources; and (3) create an organization structure that include policies, procedures, reporting patterns, and communication channels.
