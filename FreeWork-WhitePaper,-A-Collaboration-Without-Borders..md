@@ -79,14 +79,18 @@ Section 4 discusses how restrictive the conditions are, Section 5 extends the re
 
 
 
+
+
 **_In this section, we objectively derive the form, feature and implementation of crypto currency and demonstrate sufficient and necessary conditions compatible with Mises’s regression theorem._**
 
 ## A MECHANISM  FOR COLLABORATION
-_“The theory of the value of money as such can trace back the objective exchange value of money only to that point where it ceases to be the value of money and becomes merely the value of a commodity. If in this way we continually go farther and farther back we must eventually arrive at a point where we no longer find any component in the objective exchange value of money that arises from valuations based on the function of money as a common medium of exchange; where the value of money is nothing other than the value of an object that is useful in some other way than as money. Before it was usual to acquire goods in the market, not for personal consumption, but simply in order to exchange them again for the goods that were really wanted, each individual commodity was only accredited with that value given by the subjective valuations based on its direct utility.”          									Mises’s Regression Theorem_
+_“The theory of the value of money as such can trace back the objective exchange value of money only to that point where it ceases to be the value of money and becomes merely the value of a commodity. If in this way we continually go farther and farther back we must eventually arrive at a point where we no longer find any component in the objective exchange value of money that arises from valuations based on the function of money as a common medium of exchange; where the value of money is nothing other than the value of an object that is useful in some other way than as money. Before it was usual to acquire goods in the market, not for personal consumption, but simply in order to exchange them again for the goods that were really wanted, each individual commodity was only accredited with that value given by the subjective valuations based on its direct utility.”          									
+Mises’s Regression Theorem_
 
 Money, when it comes down to it, is a mechanism for collaboration. Money moves human energy, skills, and time between us, in different “containers”, and stores its value. When you control the money, you control everything– markets, prices, risk, investment, savings, rates, hiring, wages, sovereign debt, housing starts, etc. 
 The commodity value of fiat money is the underlying normative belief in the government (agent) to always act in the best interest of the commonwealth (principal). This is so because (1) all fiat currency is established by governments, and (2) the strength of this belief is directly proportional to the fiat power of the country, as observed in ICP-2011 between countries and their contemporaries. In as far as, factor productivity (principals) withhold their collaboration (money) because they are not convinced that a counterparty (agent) will not succeed in acting undetected contrary to their interest; the challenges to mobilising resources for global socio-economic growth and development can be perceived in terms of the principal-agent problem. 
 The commodity value of digital cryptocurrency is the governance implemented in the source code of the digital cryptocurrency. This protocol reliably asserts that a player in a game cannot make a credible threat to disregard a later action that will not be in their interest when the time comes to take the action. Absent that threat, a player in a game has much to gain from the ability to commit in advance. In the digital cryptocurrency ecosystem, users (principals) exchange their collaboration (money) because they are not convinced that a counterparty (agent) will succeed in taking a later action undetected contrary to their interest.
+
 
 
 _**In this section, we objectively derive the form, feature and implementation of crypto currency and demonstrate sufficient and necessary conditions compatible with Mises’s regression theorem.**_
@@ -95,15 +99,26 @@ _**In this section, we objectively derive the form, feature and implementation o
 The discussion around digital cryptocurrency and the regression theorem usually focuses on whether cryptocurrency has some intrinsic worth (non-monetary use). If digital cryptocurrency is intrinsically worthless, the regression theorem is invalid, meaning an object may become money despite lacking a non-monetary use at the outset. If cryptocurrency has some non-monetary use at the outset, the regression theorem remains intact.
 
 ### (a) In terms of the principal-agent problem.
-Almost every aspect of socio-economic life is a collective action problem, so much so that the normative scope of social science might be described through the principal-agent relationship. The principal is one who, within predefined terms, assigns a task to an agent, who performs the task on the principal’s behalf. If the agent’s incentives are not aligned with those of the principal and the principal cannot monitor the agent’s actions, the agent has both the motivation and the ability to act undetected against the principal’s interests. This scenario is referred to as the “principal–agent problem.”  It is important to assert that the entire digital currency ecosystem is a decentralised incentives marketplace. Participants have a free predictable choice of incentives (block rewards and transaction fees) or penalties (mining equipment and electricity). Network interactions are associated with economic approval. Anticipation of economic sanctions has important network consequences under the proof-of-work/stake matrix. It is observable that: (1) The ecosystem is yet to experience a “hard-fork” or substantial slowdown that is attributed to rational attacks, (2) The protocols keeps performing according to specification, even though mining pools would be able to launch collaborative attacks given the power they control. (3) The natural incentives (expected revenue of miners) and high monetary value can explain why miners keep mining given the plausibility of attacks.
+Almost every aspect of socio-economic life is a collective action problem, so much so that the normative scope of social science might be described through the principal-agent relationship. The principal is one who, within predefined terms, assigns a task to an agent, who performs the task on the principal’s behalf. If the agent’s incentives are not aligned with those of the principal and the principal cannot monitor the agent’s actions, the agent has both the motivation and the ability to act undetected against the principal’s interests. This scenario is referred to as the “principal–agent problem.”  It is important to assert that the entire digital currency ecosystem is a decentralised incentives marketplace. Participants have a free predictable choice of incentives (block rewards and transaction fees) or penalties (mining equipment and electricity). Network interactions are associated with economic approval. Anticipation of economic sanctions has important network consequences under the proof-of-work/stake matrix. 
+It is observable that: 
+(1) The ecosystem is yet to experience a “hard-fork” or substantial slowdown that is attributed to rational attacks, 
+(2) The protocols keeps performing according to specification, even though mining pools would be able to launch collaborative attacks given the power they control. 
+(3) The natural incentives (expected revenue of miners) and high monetary value can explain why miners keep mining given the plausibility of attacks.
+
 The above being true, then the assertion that “the digital currency ecosystem’s implementation of blockchain technology reliably solves the principal-agent problem” holds.
 
 ### (b) In terms of The Value of Research
 The typical way we have to evaluate the impact of research in economics and any other sciences is to count citations, and possibly weigh them in some way, (except maybe where patents are relevant). However, this only evaluates how the research output is viewed within a narrowly defined scientific community. Nederhof and Meijer (1995) argue that research does not improve living conditions directly, but that research results need to be transferred to users outside the science system to generate useful applications.
-Hofmeister (2011) espoused VA-index method allows research assess performance in terms of utility by combining the value of applications with the corresponding shares of research influence. The VA-index distributes the value of all applications that embody the works of research which the applications directly rely on, and further to the works of research of previous generations which the authors of the immediate reference sources have directly or indirectly made use of. Based on the flow of scientific results, a value-added (VA) index is developed that can, in principle, be used to assign a monetary value to any research result and, by aggregation, on entire academic disciplines or sub-disciplines.  Interestingly,it properly attribute the intellectual source of a new product or process within this model, but the exercise is of little value if it is not possible to quantify the social value of the end-application.
-Contemporarily, distributed computing is a  conceptual framework that continues to be researched in broad scientific spheres. Spin-off implementations such as blockchain technologies and digital currency and their contribution to social welfare offer an interesting perspective from where to evaluate and quantify the social value of the end-application. As of writing, 1300 Cryptocurrencies traded in 6735 Markets have a total Market Capitalisation of $232,443,124,567 volume traded in the last 24hrs is $7,666,590,179 the single largest counter is BTC with a Dominance of 55.4%. The experiential evidence makes it therefore possible to evaluate the end-application from a social-value proposition and draw sufficient conclusion.
-Transfer of knowledge to users outside the science system can therefore be regarded as final product of any scientific endeavour. The above being true, then the assertion that “market capitalisation of cryptocurrency reliably validates as important and viable, generations of scientific-research works to create techniques and systems that produce allocations that are normatively acceptable” holds. 
+Hofmeister (2011) espoused VA-index method allows research assess performance in terms of utility by combining the value of applications with the corresponding shares of research influence. The VA-index distributes the value of all applications that embody the works of research which the applications directly rely on, and further to the works of research of previous generations which the authors of the immediate reference sources have directly or indirectly made use of. 
+Based on the flow of scientific results, a value-added (VA) index is developed that can, in principle, be used to assign a monetary value to any research result and, by aggregation, on entire academic disciplines or sub-disciplines.  Interestingly,it properly attribute the intellectual source of a new product or process within this model, but the exercise is of little value if it is not possible to quantify the social value of the end-application.
+
+Contemporarily, distributed computing is a  conceptual framework that continues to be researched in broad scientific spheres. Spin-off implementations such as blockchain technologies and digital currency and their contribution to social welfare offer an interesting perspective from where to evaluate and quantify the social value of the end-application. 
+
+As of writing, 1300 Cryptocurrencies traded in 6735 Markets have a total Market Capitalisation of $232,443,124,567 volume traded in the last 24hrs is $7,666,590,179 the single largest counter is BTC with a Dominance of 55.4%. The experiential evidence makes it therefore possible to evaluate the end-application from a social-value proposition and draw sufficient conclusion.
+Transfer of knowledge to users outside the science system can therefore be regarded as final product of any scientific endeavor. The above being true, then the assertion that “market capitalisation of cryptocurrency reliably validates as important and viable, generations of scientific-research works to create techniques and systems that produce allocations that are normatively acceptable” holds. 
 
+
+
 _This section outlines a method whereby consistent with the foregoing conclusion sufficient and necessary conditions are established that support unconstrained allocations of factor productivity._
 
 ## EXPECTATIONS AND COLLECTIVE ACTION
@@ -130,65 +145,118 @@ Consider a competency framework index made up of the following four components�
 **Reputation:** All human resources attain recognition for idiosyncrasies that are important to the market. The ability to establish the degree of the binding between nodes on the network will cause the emergence of a decentralized fault-tolerant web of confidence for all nodes. This web of trust will self-administer introductions, vetting and endorsements of users based on trade, social and networking encounters.
 
 ### Formal Description
-Let T be the talent identifier, estimated using the general function of the multinormal distribution (Johnson & Kotz, 1972) below
+Let T be the talent identifier, estimated using the general function of the multinormal distribution (Johnson & Kotz, 1972) below:
 
 **fk(X)=(2π)-k2|det(C)|-12exp [-12(X-mu)T C{-1} (X-mu) ] **
 
 Where:
  “k” is the number of simultaneous abilities considered.
+
 X is the minimum threshold selected in z scores for the set of k abilities. In this case the matrix allows a different selection ratio for each variable k.
+
 C and |C| is the correlations between the abilities. In this case the matrix represent the matrix of covariances between all variables () and its inverse respectively. 
+
 The conjunctive prevalence (%Cj) corresponds to the product of the selection ratios.
 [Cj% = SR*SR*SR . . .]. 
+
 The disjunctive prevalence (%Dj) is computed by subtracting those who are not identified in a single ability domain from the whole population 
+
 [%Dj = 1 – ((1 – SR) * (1–SR ) * (1–SR ) . . .)].
+
 Let Q be qualifications, a given quantity.
+
 Let E be the experience identifier, a given quantity, various estimates suggest that, each additional year raises workers’ productivity at a given level of education by about 10 percent. 
+
 {[15:21], [22:28], [29:35], [36:42], [43:49], [50:56], [57:63], [64:70]}
+
 Let R be reputation identifier, an estimated quantity given by the sum of transitivity_coefficient, local_clustering_coefficient, global_clustering_coefficient, (ratio of in_degree_centrality to out_degree_centrality), and PageRank, estimated with standard, transitivity, clustering, centrality and PageRank expression and on dynamic runtime data.
+
 Defined in this way, we can therefore express the human-capital-adjusted labour factor input as in a trivial summation:
+
 H=T+R+q(0.1E)
+
 It is also further possible to derive this solution using a tensor object.
+
+
 ### Implementing the Work Model
 ### KAZINI.WORK
-KAZINI.WORK is a multi-agent process, control and integration framework built as an ethereum decentralised application. Most significantly, it enables a methodical, functional and procedural approach to undertake projects that are difficult or impossible for an individual agent or a monolithic system to solve. The model  provides a human-machine interface to a smart contract logic that allows anybody to create projects, interpret these projects into work, and schedule the work into tasks. Furthermore, the model allocates the tasks to agents, incentivises agent behaviours and actions to complete the tasks, generate and distribute an ERC20 token to all agents involved in the specific project.
+
+KAZINI.WORK is a multi-agent process, control and integration framework built as an ethereum decentralised application. Most significantly, it enables a methodical, functional and procedural approach to undertake projects that are difficult or impossible for an individual agent or a monolithic system to solve. 
+The model  provides a human-machine interface to a smart contract logic that allows anybody to create projects, interpret these projects into work, and schedule the work into tasks. Furthermore, the model allocates the tasks to agents, incentivises agent behaviours and actions to complete the tasks, generate and distribute an ERC20 token to all agents involved in the specific project.
+
 Its intended use is in:
-Deciding what to do and initiating how it will be done; this is the planning function. This involves any agent(s) setting a purpose or goal and establishing the objectives for achieving it consistent with higher-level individual goals, resources, and constraints in the environment.
-Arranging for the work to be done; this is the organizing function. This involves mobilising any agents) to (1) recruit, train, and assemble in teams with specified authority, responsibility, and accountability relationships; (2) acquire and allocate facilities, materials, capital, and other resources; and (3) create an organization structure that include policies, procedures, reporting patterns, and communication channels.
-Directing and motivating agent(s) to attain the goal. This is the leadership function. The framework influences the work performance and behaviour of workers and groups, through finance, accounting and settlement, agent-rating and certification.
-Monitors work performance with respect to the goal and takes necessary action whenever work begins to deviate from the goal; this is the control function. For effective control, the system tracks information about performance with respect to costs, schedules, and goal criterion. It interfaces with remediation and enablement services such as rehabilitation, welfare and career service organisations
-Assessing the four functions to determine  the functionalities,  and adjust where changes areneeded, either to the goal or to the functions themselves. 
+
+1. Deciding what to do and initiating how it will be done; this is the planning function. This involves any agent(s) setting a purpose or goal and establishing the objectives for achieving it consistent with higher-level individual goals, resources, and constraints in the environment.
+
+2. Arranging for the work to be done; this is the organizing function. This involves mobilising any agent(s) to:
+(1) recruit, train, and assemble in teams with specified authority, responsibility, and accountability relationships; 
+(2) acquire and allocate facilities, materials, capital, and other resources; and 
+(3) create an organization structure that include policies, procedures, reporting patterns, and communication channels.
+
+3. Directing and motivating agent(s) to attain the goal. This is the leadership function. The framework influences the work performance and behaviour of workers and groups, through finance, accounting and settlement, agent-rating and certification.
+
+4. Monitors work performance with respect to the goal and takes necessary action whenever work begins to deviate from the goal; this is the control function. For effective control, the system tracks information about performance with respect to costs, schedules, and goal criterion. It interfaces with remediation and enabling services such as rehabilitation, welfare and career service organisations.
+
+Assessing the four functions to determine  the functionalities, and adjust where changes are needed, either to the goal or to the functions themselves. 
+
 The setup comprises:
 A library providing the multi-user agent system objects deployed as a smart contract on an Ethereum public node.
+
 Agent types: individual, corporate, biological, physical 
-Agent roles: owner, manager, member andteam
+
+Agent roles: owner, manager, member and team
+
 Agent attributes: identity, competency, specification and edges
+
 Agent functions: identify(authenticate), endorse(sign), secure(encrypt), revoke
+
 System operations: 
-Initiating
+
+### Initiating
 Configuration: planning, scheduling, budgeting and organisation
-Direction: integration, control, tracking, communicationnegotiation
+
+Direction: integration, control, tracking, communication, negotiation
+
 Resourcing: resource acquisition, allocation and accounting
+
 Agents are "cognitive objects” interacting according to rules formulated to achieve deterministic behaviour and social interactions based on incentives, information and optimisation in the environment. Rules guidelines:
+
 Agents have roles based autonomy
+
 Agents have competency based local views
+
 Agent actions have strict performance impositions
+
 All promises are revocable with penalties
-All commitment are irrevocable 
+
+All commitments are irrevocable 
+
 Projects are “endeavours” created by agents. These set off a chain of agent behaviours and activities geared at delivering on the project goal. The agent environment is constrained by accessibility, discreteness, intertemporality and dimensionality.
-The owner provides the initial requirement (purpose/goal) of a project. The manager configures the purpose/goal into a project using a system-development-cycle approach. Members are free to place bids to undertake the defined tasks based on their competency matrix.  Teams are free to place bids to undertake the defined tasks based on their competency matrix.
-Kazini.work framework’s self-organisation and self-steering control paradigm is the mediation (middleware) that governs agent actions, task integration and resource access. System events are compelled by agent signals, incentives, interactions and information with imposition of increasing returns to scale conditions. The project then develops over time as an abstraction of a multi-agent
-s system in a self-orchestrating organisation without further intervention. 
+
+The owner provides the initial requirement (purpose/goal) of a project. 
+The manager configures the purpose/goal into a project using a system-development-cycle approach. 
+Members are free to place bids to undertake the defined tasks based on their competency matrix.  
+Teams are free to place bids to undertake the defined tasks based on their competency matrix.
+
+Kazini.work framework’s self-organisation and self-steering control paradigm is the mediation (middleware) that governs agent actions, task integration and resource access. System events are compelled by agent signals, incentives, interactions and information with imposition of increasing returns to scale conditions. The project then develops over time as an abstraction of a multi-agents system in a self-orchestrating organisation without further intervention. 
+
 
-EXCHANGE COLLABORATION 
-Recent advocates of rules for monetary policy have called for the close pegging of a variety of nominal indicators – monetary aggregates, commodity price indexes, the consumer price index, exchange rates. Subsequently the consensus today favours nominal income as the most suitable object of monetary policy. In this case, the monetary agent establishes a target level or growth rate of nominal economic activity within a currency zone (usually a single country) for a given period without adjusting for price level changes (inflation/deflation). Policy is loosened or tightened as needed to meet the set target.
-A “market-driven” monetary regime is driven by free entry of socio-economic agents who are rewarded based on their skills at orchestrating activities that translate to on-target nominal GDP growth. Thus becomes onus on the agents  to induce market participants to make socially constructive decisions— that is, to engage in capacity-generating purchases, sales and investments that are expected to lead to on-target growth in nominal spending.
-Stylised Facts or Theoretical framework
+## EXCHANGE COLLABORATION 
+Recent advocates of rules for monetary policy have called for the close pegging of a variety of nominal indicators – monetary aggregates, commodity price indexes, the consumer price index, exchange rates. Subsequently the consensus today favours nominal income as the most suitable object of monetary policy. 
+In this case, the monetary agent establishes a target level or growth rate of nominal economic activity within a currency zone (usually a single country) for a given period without adjusting for price level changes (inflation/deflation). Policy is loosened or tightened as needed to meet the set target.
+
+A “market-driven” monetary regime is driven by free entry of socio-economic agents who are rewarded based on their skills at orchestrating activities that translate to on-target nominal GDP growth. Thus becomes onus on the agents to induce market participants to make socially constructive decisions — that is, to engage in capacity-generating purchases, sales and investments that are expected to lead to on-target growth in nominal spending.
+
+### Stylised Facts or Theoretical framework
 Meade (1978), Weizsiicker (1978), Tobin (1980) and Bean (1983) developed a formal analysis of the implications of nominal income stabilization in a general equilibrium macro model. 
 Hayek and market monetarists are concerned with a policy that would keep monetary equilibrium and therefore macroeconomic stability. Hayek’s Rule (as labelled by Gustavson) and NGDP Targeting describe Hayek’s and market monetarism position respectively. 
+
 Sumner argues that “NGDP level targeting (along 5 percent trend growth rate) in the U.S.A prior to 2008 would similarly have helped reduce the severity of the Great Recession.”
+
 Taylor (1985) concentrated on dynamic aspects of nominal income targeting.
+
 McCallum (1988) made two important contributions to the recent literature on stabilization. First, he stressed the need for robustness in policy rules. Second, McCallum focused on a policy rule to which the central bank could be held precisely accountable.
+
 Following what Selgin(year) calls the “productivity norm,” alternative monetary policies focusing on nominal income rather than price level stability, such as NGDP (Nominal GDP) Targeting and Hayek’s Rule, have been proposed as better options. 
 Hall’s (1994) income targeting model and further discussed and applied in Selgin (1988) and Cachanosky (2014), find a reasonable professional consensus on the proposition that a good, if not precisely optimal, rule for monetary policy is to target nominal income.
 Murphy offers a comparative institutional analysis between NGDP Targeting and free banking. 
