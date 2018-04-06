@@ -1,7 +1,8 @@
 # Technology and Humanity in collaboration
 Envision a decentralised socio-economic network, in which any person globally, who is willing and able, can access unlimited opportunity and the requisite tooling to undertake and valorize whatever it is they choose to do. Such reality is what we call FreeWork Culture.
 
-Freework is a shared-agency ecosystem that utilises the Kazini standard to formalise all work, manage workflow and monetise its results. Our stated ideal is, the attainment of income-supported quality of life, for all humanity, through worthwhile work. The elements that collectively create the FreeWork culture are:
+Freework is a shared-agency ecosystem that utilises the Kazini standard to formalise all work, manage workflow and monetise its results. Our stated ideal is, the attainment of income-supported quality of life, for all humanity, through worthwhile work. 
+The elements that collectively create the FreeWork culture are:
 
 1. Kazini.Work (Rules governing the economic model);
 2. Able the Artificial Intelligence (WorkFlow Management Information System);
