@@ -8,7 +8,7 @@ The elements that collectively create the FreeWork culture are:
 1. Kazini.Work (Rules governing the economic model);
 2. Able the Artificial Intelligence (WorkFlow Management Information System);
 3. DoIt Currency (The value form factor) 
-4. Doers multi-agent system (Utility maximising agents who conduct economy by creating and doing work).
+4. Doers multi-agent system (Utility maximising agents who conduct economy).
 
 Kazini is a valorisation protocol and assurance platform built on ethereum blockchain. It is designed to realise socio-economic development outcomes for societies. The overall goal of the Kazini protocol is to effectively  guarantee outputs and promote the FreeWork culture ideal. These constructs work together and attain success by unitising total factor productivity, broadening markets, accounting for value-formation and monetising the end results. 
 
