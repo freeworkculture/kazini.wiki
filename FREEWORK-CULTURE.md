@@ -1,10 +1,4 @@
-
-
-
-
-## COLLABORATION WITHOUT BARRIERS
-
-### AA, BW, CD
+### COLLABORATION WITHOUT BARRIERS
 
 ## [**FreeWork Technical Whitepaper**](https://github.com/freeworkculture/kazini/blob/master/docs/FreeWork%20Culture%20-%20Technical%20WhitePaper%20%5Bdraft%20v013%5D.pdf)
 
