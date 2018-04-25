@@ -1,10 +1,8 @@
-
+### COLLABORATION WITHOUT BARRIERS
 
 ### freework@kazini.work
 
 ## [**FreeWork Technical Whitepaper**](https://github.com/freeworkculture/kazini/blob/master/docs/FreeWork%20Culture%20-%20Technical%20WhitePaper%20%5Bdraft%20v013%5D.pdf)
-
-### COLLABORATION WITHOUT BARRIERS
 
 ## ABSTRACT: 
 Money, when it comes down to it, is a tool for collaboration. Money moves human energy, skills, and time between us, in different “containers” as currency, the “containers” are also stores of value for collaboration, and as a scale for relative quantities of collaboration. Many developing countries struggle to achieve effective collaboration between layers of society, economic sectors and agents. A build-up of missed growth occasioned by an inability to steer the economy back to its growth curve following several recession cycles, pressure associated with population growth, globalisation and free market trends, threaten to perpetuate intractable poverty and futility in many nation economies. Following the 2008 economic crisis, emphasis on rules that promise to deliver better performance as measured by stability in output and prices, implemented by targeting of some nominal quantity and drawing upon modern computational capabilities emerged. A computational framework with access to the necessary information regarding changes (or predicted changes) in factor supply is well capable of precisely enforcing the monetary protocol indiscriminately. Theoretically, such a paradigm challenges the existing fiat regime regarding which base money (or monies) to receive and to offer in exchange for deposit credits or notes and opens up the space for crypto-currency/assets, tokens, derivatives and commodities to act as base-money in national or denationalised country systems. In practise, blockchain technology will become an enabler to both financial sector and central banks in developing broad-based banking system that support an especially stable relationship between the new stock of base money on the one hand and the level of spending (or NGDP) on the other. 
