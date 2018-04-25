@@ -49,7 +49,7 @@ In the paper:
 
 We establish sufficient conditions that resolve the principal-agent dilemma.
 
-We evaluate decentralised incentive systems as a proven resource mobilisation and allocation strategy.
+We evaluate shared-intentional-agency systems as a proven resource mobilisation and allocation strategy.
 
 We outline a simple intervention model for autonomous monetary and socioeconomic agents to grow rate of real factor inputs – labour and capital, which induces capacity-generating productivity, consumption and wealth in closed or open economies. 
 
